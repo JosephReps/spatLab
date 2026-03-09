@@ -13,6 +13,7 @@ export class HPP implements SpatialModel {
   reset(seed?: number) {
     // (optional) seed a RNG later; for now use Math.random
     this.tNext = null;
+    console.log(seed);
   }
 
   setLambdaPerArea(lambda: number) {

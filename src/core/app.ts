@@ -1,5 +1,5 @@
 import type { SceneBundle } from "./scene";
-import { SCENE_CONST } from "./scene";
+// import { SCENE_CONST } from "./scene";
 import type { SamplingStats, SpatialModel } from "../models/types";
 import { PointsLayer } from "../layers/pointsLayer";
 import { IntensitySurface } from "../layers/intensitySurface";
